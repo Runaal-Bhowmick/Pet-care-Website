@@ -1,6 +1,6 @@
 const COCOS_CONFIG = {
   // Set your WhatsApp number with country code (digits only, e.g. "919876543210")
-  whatsappNumber: "",
+  whatsappNumber: "917002057982",
   businessName: "Coco’s Day Care and Pet House",
   location: "Near Adabari Park, Guwahati, Assam",
   defaultMessage:
