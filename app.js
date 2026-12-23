@@ -1,10 +1,10 @@
 const COCOS_CONFIG = {
   // Set your WhatsApp number with country code (digits only, e.g. "919876543210")
   whatsappNumber: "916000601801",
-  businessName: "Coco’s Day Care and Pet House",
+  businessName: "Coco’s Pet Shop",
   location: "Near Adabari Park, Guwahati, Assam",
   defaultMessage:
-    "Hi Coco’s Day Care and Pet House, I visited your website and would like to ask about your pet daycare and supplies near Adabari Park."
+    "Hi Coco’s Pet Shop, I visited your website and would like to ask about pet products and daycare near Adabari Park."
 };
 
 const THEME_STORAGE_KEY = "cocos-theme-pref";
@@ -73,7 +73,7 @@ function initThemeController() {
     const isDark = mode === "dark";
 
     if (metaTheme) {
-      metaTheme.setAttribute("content", isDark ? "#15120F" : "#FBF8F1");
+      metaTheme.setAttribute("content", isDark ? "#0C170E" : "#EFFDF0");
     }
     if (toggleBtn) {
       toggleBtn.setAttribute("aria-pressed", String(isDark));
@@ -161,7 +161,7 @@ function initDirectWhatsAppLinks() {
   document.querySelectorAll("[data-wa-item]").forEach((button) => {
     button.addEventListener("click", () => {
       const item = button.getAttribute("data-wa-item") || "pet supplies";
-      const message = `Hi Coco’s Day Care and Pet House, could you share details on ${item} near Adabari Park?`;
+      const message = `Hi Coco’s Pet Shop, could you share availability and details on ${item} near Adabari Park?`;
       window.open(buildWhatsAppUrl(message), "_blank", "noopener,noreferrer");
     });
   });
@@ -193,19 +193,8 @@ function initMobileMenu() {
   });
 }
 
-// 4. Pauseable ribbon, offscreen 3D animation pause, & interactive Toss Ball replay
+// 4. Offscreen 3D animation pause & interactive Toss Ball replay
 function init3DPetsAndRibbon() {
-  const ribbon = document.querySelector(".ribbon");
-  const ribbonToggle = document.getElementById("ribbon-toggle");
-  if (ribbon && ribbonToggle) {
-    ribbonToggle.addEventListener("click", () => {
-      const paused = ribbon.classList.toggle("is-paused");
-      ribbonToggle.setAttribute("aria-pressed", String(paused));
-      ribbonToggle.setAttribute("aria-label", paused ? "Play moving banner" : "Pause moving banner");
-      ribbonToggle.textContent = paused ? "Play" : "Pause";
-    });
-  }
-
   // Pause 3D pet CSS animations when scrolled offscreen to save mobile battery
   const animatedPets = document.querySelectorAll(".pet3d, .pet3d-chase-lane");
   if ("IntersectionObserver" in window && animatedPets.length) {
@@ -373,17 +362,17 @@ function initWhatsAppComposer() {
     let body = "";
     switch (state.topic) {
       case "food":
-        body = `Hi Coco’s Day Care and Pet House, I’d like to check what pet food options you currently have in stock for ${who}.`;
+        body = `Hi Coco’s Pet Shop, I’d like to check what pet food options you currently have in stock for ${who}.`;
         break;
       case "supplies":
-        body = `Hi Coco’s Day Care and Pet House, I’m looking for pet supplies and accessories for ${who}. Could you share what’s available?`;
+        body = `Hi Coco’s Pet Shop, I’m looking for pet supplies and accessories for ${who}. Could you share what’s available?`;
         break;
       case "visit":
-        body = `Hi Coco’s Day Care and Pet House, I’d like to drop by near Adabari Park for a first visit and meet-and-greet with ${who}.`;
+        body = `Hi Coco’s Pet Shop, I’d like to drop by near Adabari Park for a first visit and meet-and-greet with ${who}.`;
         break;
       case "daycare":
       default:
-        body = `Hi Coco’s Day Care and Pet House, I’d like to enquire about daycare availability and rates for ${who}.`;
+        body = `Hi Coco’s Pet Shop, I’d like to enquire about daycare availability and rates for ${who}.`;
         break;
     }
 
@@ -559,13 +548,147 @@ function initScrollAndDock() {
   }
 }
 
+// 10. Products Catalog Filter (products.html)
+function initProductCatalogFilter() {
+  const tablist = document.getElementById("catalog-tabs");
+  const grid = document.getElementById("products-grid");
+  const countLabel = document.getElementById("catalog-count");
+  const buttons = document.querySelectorAll("[data-category]");
+  const cards = document.querySelectorAll(".product-card");
+  if (!tablist || !buttons.length || !cards.length) return;
+
+  const applyCategory = (btn) => {
+    const selected = btn.getAttribute("data-category") || "all";
+
+    buttons.forEach((b) => {
+      const active = b === btn;
+      b.classList.toggle("is-active", active);
+      b.setAttribute("aria-selected", String(active));
+      b.setAttribute("tabindex", active ? "0" : "-1");
+    });
+
+    let visibleCount = 0;
+    cards.forEach((card) => {
+      const match = selected === "all" || card.getAttribute("data-category") === selected;
+      card.classList.toggle("is-hidden", !match);
+      if (match) visibleCount += 1;
+    });
+
+    if (grid) {
+      grid.dataset.count = String(visibleCount);
+    }
+    if (countLabel) {
+      countLabel.textContent =
+        selected === "all"
+          ? `Showing all ${visibleCount} curated essentials`
+          : `Showing ${visibleCount} ${visibleCount === 1 ? "item" : "items"}`;
+    }
+  };
+
+  buttons.forEach((btn) => btn.addEventListener("click", () => applyCategory(btn)));
+  bindTablistKeyboard(tablist, buttons, applyCategory);
+
+  const initialCat = new URLSearchParams(window.location.search).get("category");
+  if (initialCat) {
+    const targetBtn = Array.from(buttons).find(
+      (b) => b.getAttribute("data-category") === initialCat
+    );
+    if (targetBtn) applyCategory(targetBtn);
+  }
+}
+
+// 11. Interactive Hero 3D Companion Widget & Ball Toss
+function initHeroInteractiveWidgets() {
+  const petButtons = document.querySelectorAll("[data-hero-companion]");
+  const spriteImg = document.getElementById("hero-3d-sprite");
+  const noteEl = document.getElementById("hero-companion-note");
+  const waBtn = document.getElementById("hero-companion-wa");
+  const deskStage = document.getElementById("hero-stage-tap");
+  const deskTossBtn = document.getElementById("hero-toss-btn");
+  const mobPanels = document.querySelector(".mob-panels");
+
+  const copyMap = {
+    dog: {
+      src: "assets/3d/dog-fetch.webp",
+      alt: "3D cartoon puppy ready to play fetch",
+      note: "Dog food, park leashes, toys & playgroups",
+      msg: "Hi Coco’s Pet Shop, I’m looking for dog food, supplies, or daycare near Adabari Park.",
+      label: "Ask on WhatsApp for dogs"
+    },
+    cat: {
+      src: "assets/3d/cat-run.webp",
+      alt: "3D cartoon ginger cat playfully ready",
+      note: "Cat kibble, gravy packs, condos & quiet stays",
+      msg: "Hi Coco’s Pet Shop, I’m looking for cat food, litter, condos, or calm boarding near Adabari Park.",
+      label: "Ask on WhatsApp for cats"
+    }
+  };
+
+  let tossTimer = null;
+  let mobTimer = null;
+
+  const triggerToss = (container, isMobile) => {
+    if (!container || prefersReducedMotion()) return;
+    container.classList.remove("is-tossed");
+    void container.offsetWidth;
+    container.classList.add("is-tossed");
+    if (isMobile) {
+      if (mobTimer !== null) window.clearTimeout(mobTimer);
+      mobTimer = window.setTimeout(() => {
+        mobTimer = null;
+        container.classList.remove("is-tossed");
+      }, 650);
+    } else {
+      if (tossTimer !== null) window.clearTimeout(tossTimer);
+      tossTimer = window.setTimeout(() => {
+        tossTimer = null;
+        container.classList.remove("is-tossed");
+      }, 580);
+    }
+  };
+
+  petButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const kind = btn.getAttribute("data-hero-companion") === "cat" ? "cat" : "dog";
+      const cfg = copyMap[kind];
+      petButtons.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", String(active));
+      });
+      if (spriteImg) {
+        spriteImg.src = cfg.src;
+        spriteImg.alt = cfg.alt;
+      }
+      if (noteEl) noteEl.textContent = cfg.note;
+      if (waBtn) {
+        waBtn.href = buildWhatsAppUrl(cfg.msg);
+        waBtn.setAttribute("aria-label", cfg.label);
+      }
+      triggerToss(deskStage, false);
+    });
+  });
+
+  if (deskStage) {
+    deskStage.addEventListener("click", () => triggerToss(deskStage, false));
+  }
+  if (deskTossBtn) {
+    deskTossBtn.addEventListener("click", () => triggerToss(deskStage, false));
+  }
+  if (mobPanels) {
+    mobPanels.addEventListener("click", () => triggerToss(mobPanels, true));
+  }
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initThemeController();
   initDirectWhatsAppLinks();
   initMobileMenu();
   init3DPetsAndRibbon();
+  initHeroInteractiveWidgets();
   initScrollStory();
   initOfferingsFilter();
+  initProductCatalogFilter();
   initWhatsAppComposer();
   initFaqAccordion();
   initScrollAndDock();

@@ -1,43 +1,48 @@
-/* Hallmark · v2.0.0 · genre: playful · job: visit-and-book · theme: PawHaven 3D Characters custom · posture: Committed · modes: light+dark · hero: Stage */
-/* Hallmark · pre-emit critique: P5 H5 E5 S5 R4 V5 · weakest: R, restrained layout rhythm while weaving 3D cartoon pets into odd structural edges without dedicated boxes */
+/* Hallmark · v2.0.0 · genre: playful · job: visit-and-book · theme: Coco's Pet Shop Unified CozyPaws Mint + Forest + 3D Pets · posture: Committed · modes: light+dark · hero: Full-Viewport Pet Cutout Stage */
 /* Hallmark · waive 80 · 3D cartoon dog, cat, fetch ball, and sleeping cat WebP renders animated across sections · explicitly requested by the user */
-/* Hallmark · answered F4 · hero Message on WhatsApp and spotlight/composer actions are in separate scroll screens */
 
 :root {
   color-scheme: light;
   --color-paper: #FFFFFF;
-  --color-ivory: #FBF8F1;
-  --color-sand: #FAF3E6;
-  --color-sand-deep: #F1E4CD;
-  --color-honey: #E59A2D;
-  --color-honey-hover: #D4891C;
-  --color-honey-soft: rgba(229, 154, 45, 0.20);
-  --color-espresso: #1E1915;
-  --color-espresso-hover: #332B24;
-  --color-meadow: #1F5E3B;
-  --color-meadow-hover: #17492D;
-  --color-ink: #1E1915;
-  --color-ink-secondary: #534B42;
-  --color-ink-muted: #6E6459;
-  --color-on-dark: #FDFBF7;
-  --color-on-dark-muted: #D8CFC2;
+  --color-ivory: #EFFDF0;
+  --color-sand: #E3F8E6;
+  --color-sand-deep: #A7E8B0;
+  --color-honey: #E86A10;
+  --color-honey-hover: #D45E0D;
+  --color-on-honey: #FFFFFF;
+  --color-honey-soft: rgba(232, 106, 16, 0.16);
+  --color-espresso: #003C08;
+  --color-espresso-hover: #1A3D1A;
+  --color-meadow: #1A3D1A;
+  --color-meadow-hover: #2A5A2A;
+  --color-ink: #1A3D1A;
+  --color-ink-secondary: #374151;
+  --color-ink-muted: #4B5563;
+  --color-on-dark: #EFFDF0;
+  --color-on-dark-muted: #BCE8C1;
   --color-on-meadow: #FFFFFF;
-  --color-rule: rgba(30, 25, 21, 0.10);
-  --color-rule-strong: rgba(30, 25, 21, 0.20);
-  --color-dark-rule: rgba(253, 251, 247, 0.18);
-  --color-header-bg: rgba(251, 248, 241, 0.92);
+  --color-mint-box-ink: #1A3D1A;
+  --color-panel-mint: #A7E8B0;
+  --color-panel-forest: #003C08;
+  --color-mint-stack-ring: #AEE6AE;
+  --color-cta-bubble: rgba(255, 255, 255, 0.25);
+  --color-mob-stat-div: #9BD79B;
+  --color-rule: rgba(26, 61, 26, 0.12);
+  --color-rule-strong: rgba(26, 61, 26, 0.24);
+  --color-dark-rule: rgba(239, 253, 240, 0.20);
+  --color-header-bg: rgba(239, 253, 240, 0.94);
   --color-dock-bg: rgba(255, 255, 255, 0.96);
   --color-highlight: rgba(255, 255, 255, 0.35);
-  --color-highlight-dark: rgba(255, 255, 255, 0.14);
-  --color-grid-line: rgba(229, 154, 45, 0.14);
-  --color-plate-light: #FBF8F1;
-  --color-pet-shadow: rgba(30, 25, 21, 0.22);
-  --color-pet-floor-shadow: rgba(30, 25, 21, 0.18);
+  --color-highlight-dark: rgba(255, 255, 255, 0.16);
+  --color-grid-line: rgba(26, 61, 26, 0.08);
+  --color-plate-light: #EFFDF0;
+  --color-pet-shadow: rgba(0, 60, 8, 0.22);
+  --color-pet-floor-shadow: rgba(0, 60, 8, 0.18);
 
-  --font-display: "Bricolage Grotesque", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-body: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "DM Serif Display", Georgia, serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
-  --text-hero: clamp(2.35rem, 4.5vw, 3.75rem);
+  --text-hero: clamp(2.85rem, 6.2vw, 5.5rem);
   --text-section: clamp(1.75rem, 2.8vw, 2.5rem);
 
   --space-2xs: 4px;
@@ -49,19 +54,20 @@
   --space-2xl: 64px;
   --space-3xl: 88px;
 
-  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
   --dur-micro: 150ms;
   --dur-short: 240ms;
   --dur-long: 440ms;
 
-  --shadow-sm: 0 2px 6px rgba(30, 25, 21, 0.06);
-  --shadow-clay: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 10px 26px rgba(30, 25, 21, 0.06);
-  --shadow-float: inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 14px 32px rgba(30, 25, 21, 0.14);
+  --shadow-sm: 0 2px 6px rgba(0, 60, 8, 0.06);
+  --shadow-clay: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 10px 26px rgba(0, 60, 8, 0.07);
+  --shadow-float: inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 14px 32px rgba(0, 60, 8, 0.15);
 
   --radius-sm: 8px;
   --radius-md: 12px;
-  --radius-lg: 20px;
-  --radius-xl: 24px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
   --radius-pill: 999px;
 
   --z-base: 1;
@@ -72,29 +78,32 @@
   --z-skip: 500;
 }
 
-/* Re-derived Night / Dark Mode Tokens */
+/* Re-derived Botanical Forest Night / Dark Mode Tokens */
 [data-mode="dark"] {
   color-scheme: dark;
-  --color-paper: #15120F;
-  --color-ivory: #1D1814;
-  --color-sand: #26201A;
-  --color-sand-deep: #322A22;
-  --color-honey: #EDA53B;
-  --color-honey-hover: #F2B455;
-  --color-honey-soft: rgba(237, 165, 59, 0.20);
-  --color-espresso: #0E0C0A;
-  --color-espresso-hover: #362E27;
-  --color-meadow: #2B7A4D;
-  --color-meadow-hover: #358F5C;
-  --color-ink: #F5EFE6;
-  --color-ink-secondary: #D4CABE;
-  --color-ink-muted: #A99E8E;
-  --color-rule: rgba(245, 239, 230, 0.14);
-  --color-rule-strong: rgba(245, 239, 230, 0.24);
-  --color-header-bg: rgba(21, 18, 15, 0.90);
-  --color-dock-bg: rgba(38, 32, 26, 0.95);
-  --color-grid-line: rgba(237, 165, 59, 0.12);
-  --color-pet-shadow: rgba(0, 0, 0, 0.52);
+  --color-paper: #0C170E;
+  --color-ivory: #122114;
+  --color-sand: #192D1C;
+  --color-sand-deep: #244229;
+  --color-honey: #E86A10;
+  --color-honey-hover: #F27B24;
+  --color-on-honey: #FFFFFF;
+  --color-honey-soft: rgba(232, 106, 16, 0.22);
+  --color-espresso: #071008;
+  --color-espresso-hover: #1A3D1A;
+  --color-meadow: #2A5A2A;
+  --color-meadow-hover: #367236;
+  --color-ink: #EFFDF0;
+  --color-ink-secondary: #C6E2CA;
+  --color-ink-muted: #96BA9B;
+  --color-rule: rgba(239, 253, 240, 0.14);
+  --color-rule-strong: rgba(239, 253, 240, 0.26);
+  --color-dark-rule: rgba(239, 253, 240, 0.20);
+  --color-header-bg: rgba(18, 33, 20, 0.92);
+  --color-dock-bg: rgba(25, 45, 28, 0.96);
+  --color-grid-line: rgba(167, 232, 176, 0.10);
+  --color-plate-light: #192D1C;
+  --color-pet-shadow: rgba(0, 0, 0, 0.54);
   --color-pet-floor-shadow: rgba(0, 0, 0, 0.45);
 
   --shadow-sm: inset 0 0 0 1px var(--color-rule);
@@ -125,7 +134,6 @@ body {
   font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.55;
-  font-synthesis: none;
   caret-color: var(--color-honey);
   -webkit-font-smoothing: antialiased;
   transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out);
@@ -182,7 +190,8 @@ p {
   padding: var(--space-sm) var(--space-md);
   border-radius: var(--radius-md);
   background: var(--color-honey);
-  color: var(--color-espresso);
+  color: var(--color-on-honey);
+  font-weight: 600;
 }
 
 .skip-link:focus {
@@ -191,7 +200,7 @@ p {
 
 .container {
   width: 100%;
-  max-width: 1180px;
+  max-width: 1220px;
   margin-inline: auto;
   padding-left: max(var(--space-md), env(safe-area-inset-left));
   padding-right: max(var(--space-md), env(safe-area-inset-right));
@@ -205,6 +214,7 @@ p {
 
 /* Instant focus rings */
 .btn:focus-visible,
+.cta:focus-visible,
 a:focus-visible,
 .menu-toggle:focus-visible,
 .theme-toggle:focus-visible,
@@ -213,7 +223,11 @@ a:focus-visible,
 .chip:focus-visible,
 .copy-btn:focus-visible,
 .faq-trigger:focus-visible,
-.ribbon-pause:focus-visible {
+.circle-arrow-btn:focus-visible,
+.hero-chip:focus-visible,
+.mini-seg-btn:focus-visible,
+.hero-toss-pill:focus-visible,
+.hero-3d-stage:focus-visible {
   outline: 2px solid var(--color-honey);
   outline-offset: 2px;
 }
@@ -223,7 +237,9 @@ a:focus-visible,
   outline-offset: -2px;
 }
 
-/* Header */
+/* ==========================================================================
+   Unified Coco's Pet Shop Header
+   ========================================================================== */
 .site-header {
   position: sticky;
   top: 0;
@@ -239,6 +255,7 @@ a:focus-visible,
   justify-content: space-between;
   gap: var(--space-xs);
   height: 60px;
+  position: relative;
 }
 
 .brand {
@@ -251,33 +268,25 @@ a:focus-visible,
   overflow: hidden;
 }
 
-.brand-tag {
+.brand-paw {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   width: 28px;
   height: 28px;
   flex-shrink: 0;
-  transform-origin: 50% 20%;
+  color: var(--color-honey);
   transition: transform 320ms var(--ease-out);
 }
 
-.tag-plate {
-  fill: var(--color-meadow);
+.brand-paw svg {
+  width: 100%;
+  height: 100%;
 }
 
-.tag-hole,
-.tag-pad {
-  fill: var(--color-on-meadow);
-}
-
-.tag-toe {
-  fill: var(--color-honey);
-}
-
-.brand:hover .brand-tag,
-.brand:active .brand-tag {
-  transform: rotate(-12deg) translateY(1px);
+.brand:hover .brand-paw,
+.brand:active .brand-paw {
+  transform: rotate(-10deg) scale(1.06);
 }
 
 .brand-text {
@@ -291,9 +300,10 @@ a:focus-visible,
 .brand-name {
   font-family: var(--font-display);
   font-size: 17px;
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.05;
   letter-spacing: -0.01em;
+  color: var(--color-ink);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -301,7 +311,7 @@ a:focus-visible,
 
 .brand-sub {
   display: none;
-  font-size: 12px;
+  font-size: 11px;
   line-height: 1.05;
   color: var(--color-ink-muted);
   white-space: nowrap;
@@ -312,12 +322,6 @@ a:focus-visible,
 .footer-sub-show {
   display: block;
   white-space: normal;
-}
-
-@media (min-width: 36rem) {
-  .brand-sub {
-    display: block;
-  }
 }
 
 .nav-desktop {
@@ -342,7 +346,7 @@ a:focus-visible,
   padding: 0;
   border-radius: var(--radius-pill);
   border: 1px solid var(--color-rule-strong);
-  background: var(--color-sand);
+  background: var(--color-paper);
   color: var(--color-ink);
   font-size: 13px;
   font-weight: 500;
@@ -351,7 +355,7 @@ a:focus-visible,
 }
 
 .theme-toggle:hover {
-  background: var(--color-sand-deep);
+  background: var(--color-sand);
 }
 
 .theme-toggle:active {
@@ -374,7 +378,7 @@ a:focus-visible,
   display: none;
 }
 
-@media (min-width: 32rem) {
+@media (min-width: 34rem) {
   .theme-toggle {
     width: auto;
     padding: 0 var(--space-sm);
@@ -385,7 +389,7 @@ a:focus-visible,
   }
 }
 
-/* Pill Buttons */
+/* Pill Buttons & CozyPaws Signature Orange CTA Pill */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -393,7 +397,7 @@ a:focus-visible,
   gap: var(--space-xs);
   border: 1px solid transparent;
   border-radius: var(--radius-pill);
-  font-weight: 500;
+  font-weight: 600;
   line-height: 1;
   white-space: nowrap;
   transition:
@@ -403,7 +407,9 @@ a:focus-visible,
     transform var(--dur-micro) var(--ease-out);
 }
 
-.btn:active {
+.btn:active,
+.cta:active,
+.circle-arrow-btn:active {
   transform: scale(0.97);
 }
 
@@ -412,7 +418,7 @@ a:focus-visible,
   padding-inline: var(--space-lg);
   font-size: 14px;
   background: var(--color-honey);
-  color: var(--color-espresso);
+  color: var(--color-on-honey);
   box-shadow: inset 0 1px 0 var(--color-highlight), var(--shadow-sm);
 }
 
@@ -420,19 +426,10 @@ a:focus-visible,
   background: var(--color-honey-hover);
 }
 
-.btn-dark {
-  min-height: 44px;
-  padding-inline: var(--space-md);
-  font-size: 14px;
-  background: var(--color-ink);
-  color: var(--color-paper);
-}
-
-.btn-dark:hover {
-  opacity: 0.9;
-}
-
 .btn-whatsapp {
+  min-height: 44px;
+  padding-inline: var(--space-lg);
+  font-size: 14px;
   background: var(--color-meadow);
   color: var(--color-on-meadow);
   box-shadow: inset 0 1px 0 var(--color-highlight-dark), var(--shadow-sm);
@@ -458,6 +455,7 @@ a:focus-visible,
 .btn-nav {
   width: 44px;
   min-width: 44px;
+  min-height: 44px;
   padding-inline: 0;
   gap: var(--space-2xs);
   font-size: 13px;
@@ -472,7 +470,7 @@ a:focus-visible,
   display: none;
 }
 
-@media (min-width: 22.5rem) {
+@media (min-width: 28rem) {
   .btn-nav {
     width: auto;
     padding-inline: var(--space-sm);
@@ -484,7 +482,7 @@ a:focus-visible,
 }
 
 @media (min-width: 24rem) {
-  .brand-tag {
+  .brand-paw {
     width: 32px;
     height: 32px;
   }
@@ -506,6 +504,70 @@ a:focus-visible,
 
 .btn-full {
   width: 100%;
+}
+
+/* CozyPaws Signature Two-Piece Orange Pill CTA + Circle Icon */
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  min-height: 44px;
+  padding: var(--space-xs) var(--space-xs) var(--space-xs) var(--space-lg);
+  border-radius: var(--radius-pill);
+  background: var(--color-honey);
+  color: var(--color-on-honey);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  box-shadow: var(--shadow-sm);
+  transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+
+.cta:hover {
+  background: var(--color-honey-hover);
+}
+
+.cta i {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--color-cta-bubble);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cta svg {
+  width: 15px;
+  height: 15px;
+}
+
+/* CozyPaws Signature Circular Forest Green Card Action Button */
+.circle-arrow-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--color-meadow);
+  color: var(--color-on-meadow);
+  flex-shrink: 0;
+  box-shadow: var(--shadow-sm);
+  transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+
+.circle-arrow-btn:hover {
+  background: var(--color-meadow-hover);
+}
+
+.circle-arrow-btn svg {
+  width: 18px;
+  height: 18px;
 }
 
 .menu-toggle {
@@ -567,8 +629,630 @@ a:focus-visible,
   transition: background-color var(--dur-micro) var(--ease-out);
 }
 
-.mobile-drawer-nav a:hover {
+.mobile-drawer-nav a:hover,
+.mobile-drawer-nav a[aria-current="page"] {
   background: var(--color-sand);
+}
+
+/* ==========================================================================
+   CozyPaws-Matched Hero (Uncut Dogs & Cat, Removed Side Cards, Stretched Mobile View)
+   ========================================================================== */
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroScaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.90);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes heroPhotoRise {
+  from {
+    opacity: 0;
+    transform: translateY(56px) scale(1.02);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes heroWordPop {
+  0% {
+    opacity: 0;
+    transform: translateY(44px) scale(0.76) rotate(-3deg);
+    filter: blur(6px);
+  }
+  65% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1.03) rotate(1deg);
+    filter: blur(0);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0);
+    filter: blur(0);
+  }
+}
+
+.word {
+  display: inline-block;
+  animation: heroWordPop 850ms var(--ease-pop) backwards;
+}
+
+.fade-up {
+  animation: heroFadeUp 750ms var(--ease-out) backwards;
+}
+
+.sc {
+  animation: heroScaleIn 680ms var(--ease-out) backwards;
+}
+
+.ph {
+  animation: heroPhotoRise 950ms var(--ease-out) backwards;
+}
+
+.d2 { animation-delay: 120ms; }
+.d3 { animation-delay: 200ms; }
+.d4 { animation-delay: 280ms; }
+.d5 { animation-delay: 360ms; }
+.d6 { animation-delay: 440ms; }
+.d7 { animation-delay: 520ms; }
+.d9 { animation-delay: 640ms; }
+.d10 { animation-delay: 720ms; }
+.d11 { animation-delay: 800ms; }
+.d12 { animation-delay: 880ms; }
+
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: calc(100vh - 60px);
+  min-height: calc(100dvh - 60px);
+  background: var(--color-ivory);
+  overflow: hidden;
+}
+
+.hero-desk-stage {
+  display: none;
+}
+
+.hero-location-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: 6px var(--space-sm);
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-rule-strong);
+  background: var(--color-paper);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.hero-location-pill .icon {
+  width: 15px;
+  height: 15px;
+  color: var(--color-honey);
+}
+
+.hero-quick-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-xs);
+  margin-top: var(--space-md);
+}
+
+.hero-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 6px var(--space-sm);
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-rule-strong);
+  background: var(--color-paper);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-ink);
+  white-space: nowrap;
+  transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+
+.hero-chip:hover {
+  background: var(--color-sand);
+  border-color: var(--color-honey);
+}
+
+.hero-chip:active {
+  transform: scale(0.96);
+}
+
+/* Interactive Desktop Flanking Cards */
+.hero-side-card {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-rule);
+  background: var(--color-paper);
+  box-shadow: var(--shadow-clay);
+}
+
+.hero-widget-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs);
+}
+
+.mini-seg {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  background: var(--color-sand);
+  border: 1px solid var(--color-rule);
+}
+
+.mini-seg-btn {
+  min-height: 32px;
+  padding: 4px var(--space-sm);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-ink-secondary);
+  transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+}
+
+.mini-seg-btn.is-active {
+  background: var(--color-meadow);
+  color: var(--color-on-meadow);
+}
+
+.hero-toss-pill {
+  min-height: 34px;
+  padding: 4px var(--space-sm);
+  border-radius: var(--radius-pill);
+  border: 0;
+  background: var(--color-honey);
+  color: var(--color-on-honey);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+
+.hero-toss-pill:hover {
+  background: var(--color-honey-hover);
+}
+
+.hero-toss-pill:active {
+  transform: scale(0.95);
+}
+
+.hero-3d-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 112px;
+  padding: var(--space-xs);
+  border-radius: var(--radius-lg);
+  border: 1px dashed var(--color-rule-strong);
+  background: var(--color-ivory);
+  perspective: 700px;
+}
+
+.hero-3d-sprite {
+  width: 82px;
+  height: auto;
+  filter: drop-shadow(0 10px 14px var(--color-pet-shadow));
+  transition: transform var(--dur-short) var(--ease-out);
+}
+
+.hero-3d-ball {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  width: 28px;
+  height: auto;
+  filter: drop-shadow(0 6px 10px var(--color-pet-shadow));
+  animation: ballRock3D 2.6s ease-in-out infinite;
+}
+
+@keyframes heroTossSprite {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  40% { transform: translate3d(0, -18px, 32px) rotateY(14deg) scale(1.08); }
+  75% { transform: translate3d(0, -5px, 12px) rotateY(-8deg) scale(1.02); }
+  100% { transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes heroTossBall {
+  0% { transform: translate3d(-44px, 32px, 0) rotateZ(0deg) scale(0.8); }
+  45% { transform: translate3d(-12px, -26px, 50px) rotateZ(190deg) scale(1.2); }
+  100% { transform: translate3d(0, 0, 0) rotateZ(360deg) scale(1); }
+}
+
+.hero-3d-stage.is-tossed .hero-3d-sprite {
+  animation: heroTossSprite 560ms var(--ease-out);
+}
+
+.hero-3d-stage.is-tossed .hero-3d-ball {
+  animation: heroTossBall 560ms var(--ease-out);
+}
+
+.hero-widget-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.hero-widget-note {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--color-ink-secondary);
+}
+
+.hero-visit-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.hero-live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-honey);
+  flex-shrink: 0;
+}
+
+.hero-visit-links {
+  display: grid;
+  gap: var(--space-2xs);
+}
+
+.hero-visit-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  min-height: 38px;
+  padding: 6px var(--space-sm);
+  border-radius: var(--radius-md);
+  background: var(--color-ivory);
+  border: 1px solid var(--color-rule);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-ink);
+  transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+}
+
+.hero-visit-row:hover {
+  background: var(--color-sand);
+  border-color: var(--color-honey);
+}
+
+.hero-visit-row svg {
+  width: 15px;
+  height: 15px;
+  color: var(--color-honey);
+  flex-shrink: 0;
+}
+
+/* Mobile Hero Intro & Stretched Pet Rectangles (< 768px) */
+.hero-mob {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: clamp(20px, 4vh, 36px) var(--space-md) var(--space-xs);
+  text-align: center;
+}
+
+.hero-mob h1 {
+  margin: var(--space-sm) 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.3rem, 10.5vw, 2.95rem);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+}
+
+.hero-mob-sub {
+  margin: var(--space-xs) 0 var(--space-md);
+  max-width: 32ch;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-ink-secondary);
+}
+
+.hero-mob-cta {
+  padding: var(--space-xs) var(--space-xs) var(--space-xs) var(--space-lg);
+}
+
+/* Mobile Panels: Uniformly centered larger animals + interactive tap-to-bounce ball + stretched rectangles */
+.mob-panels {
+  position: relative;
+  flex: 1 0 auto;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  width: 100%;
+  padding-top: clamp(18px, 6vh, 56px);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.mob-toss-ball {
+  position: absolute;
+  top: clamp(14px, 5vh, 46px);
+  right: 10%;
+  z-index: var(--z-pet);
+  width: 38px;
+  height: auto;
+  pointer-events: none;
+  filter: drop-shadow(0 8px 12px var(--color-pet-shadow));
+  animation: ballRock3D 2.6s ease-in-out infinite;
+}
+
+.mob-panels.is-tossed .mob-toss-ball {
+  animation: heroTossBall 640ms var(--ease-out);
+}
+
+.mob-panels .pn {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-width: 0;
+}
+
+.mob-panels .pn.l {
+  flex: 0 0 38%;
+  z-index: 1;
+  padding-top: 25.5%;
+}
+
+.mob-panels .pn.c {
+  flex: 0 0 60%;
+  margin-inline: -18%;
+  z-index: 2;
+}
+
+.mob-panels .pn.r {
+  flex: 0 0 38%;
+  z-index: 1;
+  padding-top: 23.1%;
+}
+
+.mob-panels .pn img.pic {
+  width: 100%;
+  height: auto;
+  display: block;
+  flex-shrink: 0;
+}
+
+.pn-fill {
+  flex: 1 0 12px;
+  width: 100%;
+  margin-top: -2px;
+}
+
+.pn-fill-mint {
+  background: var(--color-panel-mint);
+}
+
+.pn-fill-forest {
+  background: var(--color-panel-forest);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: var(--space-xs) var(--space-sm) var(--space-md);
+}
+
+.mob-forest-info {
+  margin-top: -12px;
+  text-align: center;
+  color: var(--color-on-dark);
+}
+
+.mob-forest-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.15;
+  color: var(--color-on-dark);
+}
+
+.mob-forest-list {
+  list-style: none;
+  margin: var(--space-xs) 0 0;
+  padding: 0;
+  display: inline-grid;
+  gap: 6px;
+  text-align: left;
+}
+
+.mob-forest-list li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--color-on-dark-muted);
+}
+
+.mob-forest-list .icon {
+  width: 13px;
+  height: 13px;
+  color: var(--color-honey);
+  flex-shrink: 0;
+}
+
+.mob-stats-strip {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-lg);
+  padding: var(--space-md);
+  background: var(--color-espresso);
+  color: var(--color-on-dark);
+}
+
+.mob-stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.mob-stats-div {
+  width: 1px;
+  height: 36px;
+  background: var(--color-dark-rule);
+}
+
+.mob-stat-val {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.05;
+}
+
+.mob-stat-label {
+  margin-top: var(--space-2xs);
+  font-size: 12px;
+  color: var(--color-on-dark-muted);
+}
+
+/* Desktop Panels (hidden < 768px) */
+.desk-panels {
+  display: none;
+}
+
+.pn {
+  position: relative;
+  min-width: 0;
+}
+
+.pn img.pic {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  object-position: bottom;
+}
+
+.ov {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: clamp(16px, 3vh, 42px);
+  text-align: center;
+  color: var(--color-mint-box-ink);
+  padding: 0 var(--space-md);
+}
+
+.ov.c {
+  color: var(--color-on-dark);
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  font-size: clamp(22px, 3.1vw, 46px);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.stack {
+  display: inline-flex;
+  align-items: center;
+}
+
+.stack img,
+.stack i {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid var(--color-mint-stack-ring);
+  object-fit: cover;
+}
+
+.stack i {
+  margin-left: -6px;
+  background: var(--color-mint-box-ink);
+  color: var(--color-on-meadow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stack i svg {
+  width: 12px;
+  height: 12px;
+}
+
+.stat svg.star,
+.mob-stat-val svg.star {
+  width: 0.65em;
+  height: 0.65em;
+  fill: var(--color-honey);
+  color: var(--color-honey);
+}
+
+.cap {
+  margin: var(--space-xs) auto 0;
+  font-size: clamp(11px, 0.95vw, 14px);
+  font-weight: 500;
+  line-height: 1.4;
+  max-width: 26ch;
+}
+
+.ov.c h2 {
+  margin: 0 0 var(--space-sm);
+  color: var(--color-on-dark);
+  font-family: var(--font-display);
+  font-size: clamp(18px, 1.8vw, 26px);
+  font-weight: 400;
+  line-height: 1.2;
 }
 
 /* ==========================================================================
@@ -606,22 +1290,12 @@ a:focus-visible,
   animation-play-state: paused !important;
 }
 
-/* 3D Motion Keyframes (transform & opacity only) */
 @keyframes leap3D {
   0%, 100% {
     transform: translate3d(0, 0, 0) rotateY(-8deg) rotateZ(-2deg);
   }
   50% {
     transform: translate3d(-4px, -14px, 28px) rotateY(8deg) rotateZ(4deg);
-  }
-}
-
-@keyframes ballOrbit3D {
-  0%, 100% {
-    transform: translate3d(0, 0, 24px) rotateZ(0deg) scale(1);
-  }
-  50% {
-    transform: translate3d(-10px, -18px, 46px) rotateZ(180deg) scale(1.08);
   }
 }
 
@@ -761,120 +1435,9 @@ a:focus-visible,
   animation: excitedBounce3D 520ms var(--ease-out);
 }
 
-/* Hero */
-.hero {
-  background-color: var(--color-ivory);
-  padding-top: var(--space-lg);
-  padding-bottom: var(--space-md);
-}
-
-.hero-stage {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-}
-
-.hero-copy {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  max-width: 44rem;
-}
-
-.hero-place {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-xs);
-  margin: 0;
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--color-meadow);
-}
-
-.hero-place .icon {
-  width: 16px;
-  height: 16px;
-}
-
-.hero-title {
-  margin: var(--space-sm) 0 0;
-  max-width: 18ch;
-  min-width: 0;
-  overflow-wrap: break-word;
-  font-family: var(--font-display);
-  font-size: var(--text-hero);
-  font-weight: 600;
-  line-height: 1.05;
-  letter-spacing: -0.025em;
-  color: var(--color-ink);
-}
-
-.hero-sub {
-  margin: var(--space-md) 0 0;
-  max-width: 48ch;
-  font-size: 16px;
-  line-height: 1.55;
-  color: var(--color-ink-secondary);
-}
-
-.hero-actions {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  max-width: 24rem;
-  gap: var(--space-sm);
-  margin-top: var(--space-lg);
-}
-
-.hero-actions .btn {
-  width: 100%;
-}
-
-.hero-lineup-wrap {
-  position: relative;
-  width: 100%;
-  margin-top: var(--space-lg);
-}
-
-.hero-lineup {
-  width: 100%;
-  overflow: hidden;
-  border-radius: var(--radius-xl);
-  background: var(--color-plate-light);
-}
-
-[data-mode="dark"] .hero-lineup {
-  box-shadow: inset 0 0 0 1px var(--color-rule);
-}
-
-.hero-lineup img {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 2.35;
-  object-fit: cover;
-  object-position: center bottom;
-}
-
-/* Odd Spot 1: 3D leaping puppy & spinning ball peeking over bottom-right corner of Hero Lineup */
-.pet3d-hero-fetch {
-  position: absolute;
-  right: 4px;
-  bottom: -16px;
-  z-index: var(--z-pet);
-  width: 84px;
-}
-
-.pet3d-ball-orbit {
-  position: absolute;
-  right: -4px;
-  top: -12px;
-  width: 26px;
-  filter: drop-shadow(0 6px 10px var(--color-pet-shadow));
-  animation: ballOrbit3D 2.6s var(--ease-out) infinite;
-}
-
-/* Pauseable Contrast Ribbon */
+/* ==========================================================================
+   Deep Forest Contrast Ribbon
+   ========================================================================== */
 .ribbon {
   position: relative;
   display: flex;
@@ -883,6 +1446,7 @@ a:focus-visible,
   background: var(--color-espresso);
   color: var(--color-on-dark);
   padding-block: var(--space-sm);
+  border-top: 1px solid var(--color-dark-rule);
 }
 
 .ribbon-track {
@@ -892,8 +1456,7 @@ a:focus-visible,
 }
 
 .ribbon:hover .ribbon-track,
-.ribbon:focus-within .ribbon-track,
-.ribbon.is-paused .ribbon-track {
+.ribbon:focus-within .ribbon-track {
   animation-play-state: paused;
 }
 
@@ -909,8 +1472,8 @@ a:focus-visible,
   align-items: center;
   gap: var(--space-sm);
   font-family: var(--font-display);
-  font-size: 15px;
-  font-weight: 500;
+  font-size: 16px;
+  font-weight: 400;
   white-space: nowrap;
 }
 
@@ -918,25 +1481,6 @@ a:focus-visible,
   width: 16px;
   height: 16px;
   color: var(--color-honey);
-}
-
-.ribbon-pause {
-  position: absolute;
-  right: var(--space-sm);
-  top: 50%;
-  transform: translateY(-50%);
-  min-height: 32px;
-  padding: var(--space-2xs) var(--space-sm);
-  border-radius: var(--radius-pill);
-  border: 1px solid var(--color-dark-rule);
-  background: var(--color-espresso);
-  color: var(--color-on-dark);
-  font-size: 12px;
-  font-weight: 500;
-}
-
-.ribbon-pause:hover {
-  background: var(--color-espresso-hover);
 }
 
 @keyframes ribbonScroll {
@@ -948,7 +1492,9 @@ a:focus-visible,
   }
 }
 
-/* Shared Section Rhythm */
+/* ==========================================================================
+   Shared Section Rhythm
+   ========================================================================== */
 .section {
   padding-block: var(--space-xl);
 }
@@ -964,9 +1510,10 @@ a:focus-visible,
   overflow-wrap: break-word;
   font-family: var(--font-display);
   font-size: var(--text-section);
-  font-weight: 600;
-  line-height: 1.14;
+  font-weight: 400;
+  line-height: 1.12;
   letter-spacing: -0.02em;
+  color: var(--color-ink);
 }
 
 .section-sub {
@@ -984,7 +1531,16 @@ a:focus-visible,
   gap: var(--space-md);
 }
 
-/* Odd Spot 2: 3D Dog & Cat chasing directly along top rim of Services cards (NO box!) */
+.section-bar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+/* ==========================================================================
+   Services Section + CozyPaws Mint Cards + 3D Chase & Cat Nap
+   ========================================================================== */
 .services-wrap {
   position: relative;
   margin-top: var(--space-lg);
@@ -1032,12 +1588,9 @@ a:focus-visible,
   gap: var(--space-md);
   padding: var(--space-lg);
   border-radius: var(--radius-xl);
+  border: 1px solid var(--color-rule);
   background-color: var(--color-sand);
   transition: transform var(--dur-short) var(--ease-out);
-}
-
-[data-mode="dark"] .service-card {
-  box-shadow: inset 0 0 0 1px var(--color-rule);
 }
 
 @media (hover: hover) {
@@ -1046,7 +1599,6 @@ a:focus-visible,
   }
 }
 
-/* Odd Spot 3: 3D Sleeping Cat curled directly on top-right corner of Cat Naps card */
 .service-card-has-sleeper {
   padding-top: var(--space-xl);
 }
@@ -1066,9 +1618,10 @@ a:focus-visible,
 .service-card h3 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 20px;
-  font-weight: 600;
-  line-height: 1.2;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.18;
+  color: var(--color-ink);
 }
 
 .service-card p {
@@ -1082,6 +1635,7 @@ a:focus-visible,
   position: relative;
   border-radius: var(--radius-lg);
   background: var(--color-plate-light);
+  overflow: hidden;
 }
 
 .service-media img {
@@ -1090,14 +1644,28 @@ a:focus-visible,
   aspect-ratio: 16 / 10;
   object-fit: cover;
   object-position: center 24%;
-  border-radius: var(--radius-lg);
 }
 
 .service-media-studio img {
   object-position: center;
 }
 
-/* Scroll Effect Section: Sticky 3-Chapter Story + Odd-Spot 3D Ball Fetch */
+.service-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.service-foot-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+/* ==========================================================================
+   Scroll Story Choreography
+   ========================================================================== */
 .story-header {
   max-width: 42rem;
 }
@@ -1135,6 +1703,7 @@ a:focus-visible,
   position: relative;
   overflow: hidden;
   border-radius: var(--radius-xl);
+  border: 1px solid var(--color-rule);
   background: var(--color-paper);
   box-shadow: var(--shadow-clay);
 }
@@ -1185,7 +1754,9 @@ a:focus-visible,
 .story-caption-bar strong {
   display: block;
   font-family: var(--font-display);
-  font-size: 16px;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--color-ink);
 }
 
 .story-caption-bar span {
@@ -1199,9 +1770,9 @@ a:focus-visible,
   min-height: 44px;
   padding: var(--space-xs) var(--space-md);
   border-radius: var(--radius-pill);
-  border: 1px solid var(--color-rule-strong);
+  border: 0;
   background: var(--color-honey);
-  color: var(--color-espresso);
+  color: var(--color-on-honey);
   font-size: 13px;
   font-weight: 600;
   white-space: nowrap;
@@ -1217,7 +1788,6 @@ a:focus-visible,
   transform: scale(0.96);
 }
 
-/* Odd Spot 4: 3D Dog & Tossed Ball escaping outside bottom-right of sticky scroll card */
 .pet3d-story-corner {
   position: absolute;
   right: -18px;
@@ -1251,7 +1821,7 @@ a:focus-visible,
   border-radius: var(--radius-xl);
   background: var(--color-paper);
   box-shadow: var(--shadow-sm);
-  border: 1px solid transparent;
+  border: 1px solid var(--color-rule);
   transition: border-color var(--dur-short) var(--ease-out);
 }
 
@@ -1263,8 +1833,9 @@ a:focus-visible,
   margin: var(--space-sm) 0 0;
   max-width: 72%;
   font-family: var(--font-display);
-  font-size: 20px;
-  font-weight: 600;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--color-ink);
 }
 
 .chapter-step {
@@ -1284,7 +1855,6 @@ a:focus-visible,
   color: var(--color-ink-secondary);
 }
 
-/* Mobile odd-spot 3D pets on chapter corners */
 .pet3d-chapter-fetch,
 .pet3d-chapter-cat,
 .pet3d-chapter-sleep {
@@ -1317,7 +1887,9 @@ a:focus-visible,
   margin-top: var(--space-sm);
 }
 
-/* Odd Spot 5: 3D Golden Pup peeking over the top-right rim of the Dark Spotlight card */
+/* ==========================================================================
+   Dark Forest Spotlight Card (Matches Hero #003C08 Center Card)
+   ========================================================================== */
 .section-spotlight {
   padding-block: var(--space-xl);
 }
@@ -1369,8 +1941,9 @@ a:focus-visible,
   max-width: 18ch;
   font-family: var(--font-display);
   font-size: var(--text-section);
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.12;
+  color: var(--color-on-dark);
 }
 
 .spotlight-panel p {
@@ -1381,7 +1954,9 @@ a:focus-visible,
   color: var(--color-on-dark-muted);
 }
 
-/* 3-Column Daycare & Store Offerings + Odd Spot 6 (3D Cat batting ball) */
+/* ==========================================================================
+   Offerings & Filter Pills
+   ========================================================================== */
 .showcase-head {
   display: flex;
   flex-direction: column;
@@ -1398,6 +1973,7 @@ a:focus-visible,
   padding: var(--space-2xs);
   border-radius: var(--radius-pill);
   background: var(--color-sand);
+  border: 1px solid var(--color-rule);
 }
 
 .pill-btn {
@@ -1419,7 +1995,8 @@ a:focus-visible,
 
 .pill-btn.is-active {
   background: var(--color-honey);
-  color: var(--color-espresso);
+  color: var(--color-on-honey);
+  font-weight: 600;
 }
 
 .offerings-grid {
@@ -1449,7 +2026,6 @@ a:focus-visible,
   display: none;
 }
 
-/* Odd Spot 6: 3D Cat batting 3D ball on bottom-right corner of featured store card */
 .pet3d-offer-cat {
   position: absolute;
   right: 8px;
@@ -1481,8 +2057,9 @@ a:focus-visible,
 .offer-card h3 {
   margin: var(--space-md) 0 0;
   font-family: var(--font-display);
-  font-size: 20px;
-  font-weight: 600;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--color-ink);
 }
 
 .offer-top p {
@@ -1528,12 +2105,171 @@ a:focus-visible,
   top: 6px;
   width: 6px;
   height: 10px;
-  border-right: 2px solid var(--color-meadow);
-  border-bottom: 2px solid var(--color-meadow);
+  border-right: 2px solid var(--color-honey);
+  border-bottom: 2px solid var(--color-honey);
   transform: rotate(40deg);
 }
 
-/* Contact & Interactive WhatsApp Composer + Odd Spot 7 (3D Pup perched above card) */
+.showcase-foot-cta {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-xl);
+}
+
+/* ==========================================================================
+   Explore Products Page (products.html) Styles
+   ========================================================================== */
+.catalog-hero {
+  background: var(--color-ivory);
+  padding-block: var(--space-xl);
+  border-bottom: 1px solid var(--color-rule);
+}
+
+.catalog-hero-shell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.catalog-hero-title {
+  margin: 0;
+  max-width: 18ch;
+  font-family: var(--font-display);
+  font-size: var(--text-hero);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+}
+
+.catalog-hero-sub {
+  margin: var(--space-md) 0 0;
+  max-width: 52ch;
+  font-size: 16px;
+  color: var(--color-ink-secondary);
+}
+
+.catalog-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin-top: var(--space-lg);
+}
+
+.catalog-count {
+  margin: var(--space-md) 0 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-ink-muted);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-lg);
+  margin-top: var(--space-xl);
+}
+
+.product-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-rule);
+  background: var(--color-paper);
+  overflow: hidden;
+  transition: transform var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+}
+
+.product-card.is-hidden {
+  display: none;
+}
+
+@media (hover: hover) {
+  .product-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--color-honey);
+  }
+}
+
+.product-media {
+  position: relative;
+  background: var(--color-ivory);
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.product-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-tag {
+  position: absolute;
+  left: var(--space-sm);
+  top: var(--space-sm);
+  padding: 5px var(--space-sm);
+  border-radius: var(--radius-pill);
+  background: var(--color-paper);
+  border: 1px solid var(--color-rule);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.product-arrow {
+  position: absolute;
+  right: var(--space-sm);
+  bottom: var(--space-sm);
+}
+
+.product-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: var(--space-lg);
+}
+
+.product-body h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--color-ink);
+}
+
+.product-body p {
+  margin: var(--space-xs) 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-ink-secondary);
+}
+
+.product-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  margin-top: var(--space-lg);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--color-rule);
+}
+
+.product-availability {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-ink-muted);
+}
+
+/* ==========================================================================
+   Contact & Interactive WhatsApp Composer
+   ========================================================================== */
 .contact-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -1620,6 +2356,7 @@ a:focus-visible,
   padding: var(--space-lg);
   padding-top: var(--space-xl);
   border-radius: var(--radius-xl);
+  border: 1px solid var(--color-rule);
   background: var(--color-sand);
   box-shadow: var(--shadow-clay);
 }
@@ -1628,8 +2365,9 @@ a:focus-visible,
   margin: 0;
   max-width: 72%;
   font-family: var(--font-display);
-  font-size: 22px;
-  font-weight: 600;
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--color-ink);
 }
 
 .composer-sub {
@@ -1700,9 +2438,9 @@ a:focus-visible,
 }
 
 .chip.is-active {
-  background: var(--color-ink);
-  border-color: var(--color-ink);
-  color: var(--color-paper);
+  background: var(--color-meadow);
+  border-color: var(--color-meadow);
+  color: var(--color-on-meadow);
 }
 
 .chip.is-active::before {
@@ -1785,7 +2523,9 @@ a:focus-visible,
   margin-top: var(--space-md);
 }
 
-/* FAQ Split + Odd Spot 8 (3D Sleeping Cat curled right on top of the FAQ list!) */
+/* ==========================================================================
+   FAQ Split + 3D Sleeping Cat
+   ========================================================================== */
 .faq-split {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -1832,8 +2572,8 @@ a:focus-visible,
   background: transparent;
   text-align: left;
   font-family: var(--font-display);
-  font-size: 17px;
-  font-weight: 500;
+  font-size: 19px;
+  font-weight: 400;
   line-height: 1.3;
   color: var(--color-ink);
 }
@@ -1879,7 +2619,9 @@ a:focus-visible,
   color: var(--color-ink-secondary);
 }
 
-/* Footer + Odd Spot 9 (3D Goodbye Duo) */
+/* ==========================================================================
+   Footer & Mobile Dock
+   ========================================================================== */
 .site-footer {
   background: var(--color-ivory);
   border-top: 1px solid var(--color-rule);
@@ -1936,8 +2678,9 @@ a:focus-visible,
 .footer-col h3 {
   margin: 0 0 var(--space-sm);
   font-family: var(--font-display);
-  font-size: 15px;
-  font-weight: 600;
+  font-size: 17px;
+  font-weight: 400;
+  color: var(--color-ink);
 }
 
 .footer-col ul {
@@ -2021,6 +2764,7 @@ a:focus-visible,
   gap: var(--space-sm);
   padding: var(--space-xs) var(--space-xs) var(--space-xs) var(--space-md);
   border-radius: var(--radius-pill);
+  border: 1px solid var(--color-rule);
   background: var(--color-dock-bg);
   backdrop-filter: blur(10px);
   box-shadow: var(--shadow-float);
@@ -2035,9 +2779,10 @@ a:focus-visible,
 
 .dock-title {
   font-family: var(--font-display);
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 15px;
+  font-weight: 400;
   line-height: 1.2;
+  color: var(--color-ink);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -2059,22 +2804,6 @@ a:focus-visible,
 }
 
 /* Gate 62 safe entrances */
-.enter-item {
-  animation: enterUp var(--dur-long) var(--ease-out) backwards;
-  animation-delay: calc(var(--stagger, 0) * 55ms);
-}
-
-@keyframes enterUp {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
 .has-js .reveal {
   opacity: 0;
   transform: translateY(12px);
@@ -2086,7 +2815,9 @@ a:focus-visible,
   transform: translateY(0);
 }
 
-/* Tablet (>= 40rem / 640px) */
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
 @media (min-width: 40rem) {
   .container {
     padding-inline: var(--space-lg);
@@ -2096,28 +2827,8 @@ a:focus-visible,
     gap: var(--space-sm);
   }
 
-  .hero-actions {
-    flex-direction: row;
-    justify-content: center;
-    max-width: none;
-  }
-
-  .hero-actions .btn {
-    width: auto;
-  }
-
-  .hero-lineup img {
-    aspect-ratio: 2.75;
-  }
-
-  .pet3d-hero-fetch {
-    right: 16px;
-    bottom: -24px;
-    width: 126px;
-  }
-
-  .pet3d-ball-orbit {
-    width: 36px;
+  .brand-sub {
+    display: block;
   }
 
   .pet3d-chase-lane {
@@ -2133,7 +2844,8 @@ a:focus-visible,
     width: 90px;
   }
 
-  .services-grid {
+  .services-grid,
+  .products-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--space-lg);
   }
@@ -2149,7 +2861,7 @@ a:focus-visible,
   }
 }
 
-/* Desktop Nav & Sticky Scroll Diptych (>= 48rem / 768px) */
+/* Desktop Hero Panels, Desktop Nav & Sticky Scroll Diptych (>= 48rem / 768px) */
 @media (min-width: 48rem) {
   html {
     scroll-padding-bottom: var(--space-lg);
@@ -2162,10 +2874,10 @@ a:focus-visible,
   .nav-desktop {
     display: flex;
     align-items: center;
-    gap: var(--space-sm);
+    gap: var(--space-lg);
     font-size: 14px;
     font-weight: 500;
-    color: var(--color-ink-secondary);
+    color: var(--color-ink-muted);
   }
 
   .nav-desktop a {
@@ -2174,7 +2886,8 @@ a:focus-visible,
     transition: color var(--dur-micro) var(--ease-out);
   }
 
-  .nav-desktop a:hover {
+  .nav-desktop a:hover,
+  .nav-desktop a[aria-current="page"] {
     color: var(--color-ink);
   }
 
@@ -2189,6 +2902,66 @@ a:focus-visible,
     display: none;
   }
 
+  /* Desktop Hero: Interactive Stage + Full Uncut Dogs & Cat Bottom Panels */
+  .hero {
+    min-height: calc(100vh - 68px);
+    min-height: calc(100dvh - 68px);
+    gap: clamp(12px, 2vh, 24px);
+  }
+
+  .hero-mob,
+  .mob-panels,
+  .mob-stats-strip {
+    display: none;
+  }
+
+  .hero-desk-stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: clamp(16px, 3vh, 32px);
+    position: relative;
+    z-index: 6;
+  }
+
+  .hero-center-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-width: 0;
+  }
+
+  .hero-desk-title {
+    margin: var(--space-sm) 0 0;
+    color: var(--color-ink);
+    font-family: var(--font-display);
+    font-size: clamp(44px, 5.4vw, 84px);
+    font-weight: 400;
+    line-height: 0.96;
+    letter-spacing: -0.025em;
+  }
+
+  .hero-desk-title span.l {
+    display: block;
+  }
+
+  .desk-panels {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    align-items: flex-end;
+    width: 100%;
+  }
+
+  .desk-panels .pn {
+    flex: 1;
+  }
+
+  .desk-panels .pn.c {
+    flex: 1.14;
+  }
+
   .section {
     padding-block: var(--space-2xl);
   }
@@ -2199,7 +2972,6 @@ a:focus-visible,
     justify-content: space-between;
   }
 
-  /* Desktop Sticky Diptych */
   .scroll-diptych {
     grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
     gap: var(--space-xl);
@@ -2253,18 +3025,21 @@ a:focus-visible,
     padding: var(--space-xl);
   }
 
-  .offerings-grid {
+  .offerings-grid,
+  .products-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: var(--space-lg);
   }
 
-  .offerings-grid[data-count="2"] {
+  .offerings-grid[data-count="2"],
+  .products-grid[data-count="2"] {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     max-width: 52rem;
     margin-inline: auto;
   }
 
-  .offerings-grid[data-count="1"] {
+  .offerings-grid[data-count="1"],
+  .products-grid[data-count="1"] {
     grid-template-columns: minmax(0, 1fr);
     max-width: 30rem;
     margin-inline: auto;
@@ -2333,28 +3108,35 @@ a:focus-visible,
   }
 }
 
+/* Desktop Flanking Interactive Cards (>= 60rem / 960px) */
+@media (min-width: 60rem) {
+  .hero-desk-stage {
+    display: grid;
+    grid-template-columns: minmax(210px, 250px) minmax(0, 1fr) minmax(210px, 250px);
+    gap: clamp(16px, 2vw, 32px);
+    align-items: center;
+  }
+
+  .hero-side-card {
+    display: flex;
+  }
+}
+
 /* Large Desktop (>= 64rem / 1024px) */
 @media (min-width: 64rem) {
   .nav-desktop {
-    gap: var(--space-lg);
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    gap: var(--space-xl);
   }
 
-  .hero {
-    padding-top: var(--space-xl);
+  .brand-name {
+    font-size: 22px;
   }
 
-  .hero-lineup-wrap {
-    max-width: 1120px;
-  }
-
-  .hero-lineup img {
-    aspect-ratio: 2.85;
-  }
-
-  .pet3d-hero-fetch {
-    right: 24px;
-    bottom: -26px;
-    width: 146px;
+  .hero-desk-title {
+    font-size: clamp(50px, 5.2vw, 86px);
   }
 
   .section {
@@ -2367,12 +3149,16 @@ a:focus-visible,
     scroll-behavior: auto;
   }
 
-  .enter-item,
+  .word,
+  .fade-up,
+  .sc,
+  .ph,
   .has-js .reveal {
     opacity: 1;
     transform: none;
     animation: none;
     transition: none;
+    filter: none;
   }
 
   .ribbon-track,
@@ -2384,10 +3170,11 @@ a:focus-visible,
   .pet3d-breathe + .pet3d-shadow,
   .pet3d-peek-tilt,
   .pet3d-tilt-wag,
-  .pet3d-ball-orbit,
   .pet3d-ball-throw,
   .pet3d-story-dog,
-  .pet3d-mini-ball {
+  .pet3d-mini-ball,
+  .hero-3d-ball,
+  .mob-toss-ball {
     animation: none;
   }
 
